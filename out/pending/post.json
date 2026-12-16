@@ -1,23 +1,22 @@
 {
-  "createdAt": "2026-12-15T17:43:49.302Z",
+  "createdAt": "2026-12-16T07:40:18.290Z",
   "format": "reel",
-  "pillar": "stat",
-  "template": "stat",
-  "topic": "What percentage of teens say they want to start a business",
-  "caption": "60% of teens already want to build something of their own.\nThe gap isn't ambition. It's knowing where to begin.\nHustleUp gives your teen a real starting point, real skills, and a real chance to earn.\nSee how it works → hustleup.us\n\n#parentingteens #raisingteens #teenentrepreneur #raisingentrepreneurs #lifeskills #moneyskills #teenmoney #motivatedteens #futureready #teenconfidence #hustleup #youthentrepreneurship",
-  "alt_text": "A graphic showing the stat '60% of teens want to start a business' in bold text on a clean background, with the HustleUp logo and website URL at the bottom.",
+  "pillar": "confidence",
+  "template": "transformation",
+  "topic": "From 'I'm bored' to their first $90 weekend",
+  "caption": "Last weekend my son told me he was bored. This weekend he made $90.\n\nHustleUp walked him through exactly what to offer, what to charge, and how to find his first few customers.\n\nNo lectures from me. Just a kid who now walks a little taller.\n\nSee how it works → hustleup.us\n\n#parentingteens #raisingteens #teenentrepreneur #raisingentrepreneurs #lifeskills #moneyskills #confidentkids #teenconfidence #sidehustle #teenmoney #parentingwin #screentime #hustleup #teensuccess",
+  "alt_text": "A teenager smiling while counting cash at a kitchen table, looking proud and confident after completing their first paid side hustle.",
   "media": {
     "video": "post.mp4",
     "preview": "preview.gif",
     "durationSec": 12,
-    "music": "hype.m4a"
+    "music": "momentum.m4a"
   },
   "copy": {
-    "eyebrow": "DID YOU KNOW",
-    "stat": "60%",
-    "headline": "of teens say they want to start a business",
-    "body": "A 2023 Junior Achievement survey found 60% of teens are interested in entrepreneurship — most just never get a roadmap to start.",
-    "caption": "60% of teens already want to build something of their own.\nThe gap isn't ambition. It's knowing where to begin.\nHustleUp gives your teen a real starting point, real skills, and a real chance to earn.\nSee how it works → hustleup.us",
+    "before": "Bored teen, phone glued to hand",
+    "after": "Confident kid, $90 richer this weekend",
+    "body": "One weekend. A lawn mowing route or a simple errand run. That's all it takes for your teen to feel what earning their own money actually feels like.",
+    "caption": "Last weekend my son told me he was bored. This weekend he made $90.\n\nHustleUp walked him through exactly what to offer, what to charge, and how to find his first few customers.\n\nNo lectures from me. Just a kid who now walks a little taller.\n\nSee how it works → hustleup.us",
     "hashtags": [
       "#parentingteens",
       "#raisingteens",
@@ -25,14 +24,16 @@
       "#raisingentrepreneurs",
       "#lifeskills",
       "#moneyskills",
-      "#teenmoney",
-      "#motivatedteens",
-      "#futureready",
+      "#confidentkids",
       "#teenconfidence",
+      "#sidehustle",
+      "#teenmoney",
+      "#parentingwin",
+      "#screentime",
       "#hustleup",
-      "#youthentrepreneurship"
+      "#teensuccess"
     ],
-    "alt_text": "A graphic showing the stat '60% of teens want to start a business' in bold text on a clean background, with the HustleUp logo and website URL at the bottom.",
+    "alt_text": "A teenager smiling while counting cash at a kitchen table, looking proud and confident after completing their first paid side hustle.",
     "handle": "@hustleupapp",
     "url": "hustleup.us",
     "tagline": "Real steps. Real earnings. Real skills."
